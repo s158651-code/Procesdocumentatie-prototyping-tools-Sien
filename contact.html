@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Procesdocumentatie - Sien Cober</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <link rel="stylesheet" href="assets/nav-grid.css">
+  <script defer src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-800 text-white">
+
+<header>
+  <nav class="grid grid-cols-3 gap-4 items-center py-4 bg-lime-400 text-black">
+    <div class="hamburger mx-4 cursor-pointer" onclick="toggleMenu()">
+      <span class="block w-8 h-1 bg-black mb-1"></span>
+      <span class="block w-8 h-1 bg-black mb-1"></span>
+      <span class="block w-8 h-1 bg-black"></span>
+    </div>
+
+    <div class="justify-self-center flex gap-8 font-semibold">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobiel overlay menu - zelfde als op andere pagina's -->
+<div id="overlay-menu" class="fixed inset-0 bg-gray-900 bg-opacity-95 hidden z-50 overflow-y-auto" onclick="toggleMenu()">
+  <div class="flex flex-col min-h-screen" onclick="event.stopPropagation()">
+    <div class="flex justify-end p-6">
+      <button class="text-white text-4xl focus:outline-none" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="flex-1 flex items-center justify-center px-8">
+      <nav class="w-full max-w-md">
+        <ul class="space-y-3 text-xl font-semibold text-center">
+          <li><a href="index.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Home</a></li>
+          <li><a href="week1.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 1</a></li>
+          <li><a href="week2.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 2</a></li>
+          <li><a href="week3.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 3</a></li>
+          <li><a href="week4.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 4</a></li>
+          <li><a href="week5.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 5</a></li>
+          <li><a href="week6.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 6</a></li>
+          <li><a href="week7.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 7</a></li>
+          <li><a href="week8.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 8</a></li>
+          <li><a href="week9.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 9</a></li>
+          <li><a href="week10.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 10</a></li>
+          <li><a href="week11.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 11</a></li>
+          <li><a href="week12.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 12</a></li>
+          <li><a href="contact.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="p-8"></div>
+  </div>
+</div>
+
+<main class="container mx-auto px-6 mt-12 max-w-4xl">
+  <h1 class="text-5xl font-bold text-center mb-12 text-lime-400">Contact</h1>
+
+  <section class="bg-gray-700 rounded-lg p-10 shadow-xl text-center">
+    <p class="text-xl mb-8 leading-relaxed">
+      Heb je vragen over mijn procesdocumentatie, feedback, of wil je gewoon contact opnemen?
+    </p>
+
+    <div class="space-y-6 text-lg">
+      <p>
+        <strong>Naam:</strong> Sien Cober
+      </p>
+      <p>
+        <strong>E-mail:</strong> 
+        <a href="mailto:jouw.email@voorbeeld.com" class="text-lime-400 hover:underline">siencober@gmail.com</a>
+      </p>
+      <p>
+        <strong>Studentnummer:</strong> 158651
+      </p>
+      <p>
+        <strong>Opleiding:</strong> GDM Ap hogeschool Antwerpen
+      </p>
+    </div>
+
+    <p class="mt-10 text-gray-300">
+      Je kunt me het beste bereiken via e-mail. Ik reageer zo snel mogelijk!
+    </p>
+  </section>
+</main>
+
+<!-- Knop terug naar home -->
+<div class="text-center mt-16 mb-12">
+  <a href="index.html" class="inline-block bg-lime-400 hover:bg-lime-600 text-black font-bold text-xl py-4 px-10 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition duration-300">
+    Terug naar home
+  </a>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("overlay-menu").classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>

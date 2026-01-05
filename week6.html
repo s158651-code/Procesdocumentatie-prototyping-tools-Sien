@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 1 - Procesdocumentatie - Sien Cober</title>
+  <link href="./dist/output.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flexboxes.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/typography.css">
+  <link rel="stylesheet" href="assets/nav-grid.css">
+  <script defer src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-800 text-white">
+
+<header>
+  <nav class="grid grid-cols-3 gap-4 items-center py-4 bg-lime-400 text-black">
+    <div class="hamburger mx-4 cursor-pointer" onclick="toggleMenu()">
+      <span class="block w-8 h-1 bg-black mb-1"></span>
+      <span class="block w-8 h-1 bg-black mb-1"></span>
+      <span class="block w-8 h-1 bg-black"></span>
+    </div>
+
+    <div class="justify-self-center flex gap-8 font-semibold">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- Hetzelfde mobiele menu als op index.html -->
+<div id="overlay-menu" class="fixed inset-0 bg-gray-900 bg-opacity-95 hidden z-50 overflow-y-auto" onclick="toggleMenu()">
+  <div class="flex flex-col min-h-screen" onclick="event.stopPropagation()">
+    <div class="flex justify-end p-6">
+      <button class="text-white text-4xl focus:outline-none" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="flex-1 flex items-center justify-center px-8">
+      <nav class="w-full max-w-md">
+        <ul class="space-y-3 text-xl font-semibold text-center">
+          <li><a href="index.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Home</a></li>
+          <li><a href="week1.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 1</a></li>
+          <li><a href="week2.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 2</a></li>
+          <li><a href="week3.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 3</a></li>
+          <li><a href="week4.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 4</a></li>
+          <li><a href="week5.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 5</a></li>
+          <li><a href="week6.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 6</a></li>
+          <li><a href="week7.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 7</a></li>
+          <li><a href="week8.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 8</a></li>
+          <li><a href="week9.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 9</a></li>
+          <li><a href="week10.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 10</a></li>
+          <li><a href="week11.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 11</a></li>
+          <li><a href="week12.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Week 12</a></li>
+          <li><a href="contact.html" class="block text-white hover:text-lime-400 py-3 rounded transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="p-8"></div>
+  </div>
+</div>
+
+<main class="container mx-auto px-6 mt-12 max-w-4xl">
+  <h1 class="text-5xl font-bold text-center mb-12 text-lime-400">Week 6</h1>
+
+  <section class="mb-12 bg-gray-700 rounded-lg p-8 shadow-lg">
+    <h2 class="text-3xl font-semibold mb-6 text-lime-400">Wat heb ik deze week gedaan?</h2>
+    <p class="text-lg leading-relaxed text-gray-200">
+      In week zes lag de focus op de voorbereiding van de technische uitwerking van de treinschermen. Na het ontwerpen en verbeteren van de mid-fi schermen in Figma, werd deze week gebruikt om de overstap naar code beter te begrijpen.<br><br>
+      We bekeken hoe de ontwerpen uit Figma later vertaald konden worden naar HTML en CSS. Hierbij werd aandacht besteed aan structuur en opbouw, zodat duidelijk werd welke onderdelen van het ontwerp later in code moesten worden omgezet.
+    </p>
+  </section>
+
+  <section class="mb-12 bg-gray-700 rounded-lg p-8 shadow-lg">
+    <h2 class="text-3xl font-semibold mb-6 text-lime-400">Moeilijkheden / eerste indruk</h2>
+    <p class="text-lg leading-relaxed text-gray-200">
+      Hoewel er deze week nog geen uitgebreide code werd geschreven, was het wel een belangrijke stap in het proces. Het bleef soms abstract om te visualiseren hoe een visueel ontwerp precies in code zou worden omgezet.
+    </p>
+  </section>
+
+  <section class="mb-12 bg-gray-700 rounded-lg p-8 shadow-lg">
+    <h2 class="text-3xl font-semibold mb-6 text-lime-400">Wat heb ik geleerd?</h2>
+    <p class="text-lg leading-relaxed text-gray-200">
+      Dit hielp mij om de link te leggen tussen visueel ontwerp en technische realisatie. Ik begon beter te begrijpen dat een goed voorbereid ontwerp het coderen later overzichtelijker en haalbaarder maakt.<br><br>
+      Week zes vormde zo een overgang van het ontwerpmatige gedeelte van het vak naar het meer technische luik dat in de volgende weken verder werd uitgewerkt.
+    </p>
+  </section>
+</main>
+
+<!-- Screenshots onder elkaar met veel ruimte -->
+<section class="mb-24">
+  <h2 class="text-3xl font-semibold mb-16 text-lime-400 text-center">Screenshots van deze week</h2>
+
+  <div class="space-y-20 max-w-3xl mx-auto">
+    <!-- Foto 1 -->
+    <div class="flex flex-col items-center">
+      <img 
+        src="images/Mid-fi figma vertrekscherm.png" 
+        alt="Mid-fi verbetert vertrekscherm" 
+        class="rounded-lg shadow-2xl max-w-full h-auto border-4 border-lime-400 rotate-0 max-w-md">
+      <p class="text-center text-gray-400 mt-8 italic text-sm">
+        Mid-fi vertrekscherm aangepast aan feedback
+      </p>
+    </div>
+
+    <!-- Foto 2 - kleiner gemaakt -->
+  <div class="flex flex-col items-center">
+    <img 
+      src="images/Mid-fi verbetert perronscherm.png" 
+      alt="Mid-fi verbetert perronscherm" 
+      class="rounded-lg shadow-2xl border-4 border-lime-400 max-w-sm h-auto mx-auto">
+  <p class="text-center text-gray-400 mt-6 italic text-sm">
+    Mid-fi perronscherm aangepast aan feedback
+   </p>
+  </div>
+
+  <!-- Foto 3 -->
+    <div class="flex flex-col items-center">
+      <img 
+        src="images/Mid-fi figma waggonscherm.png" 
+        alt="Mid-fi verbetert wagonscherm" 
+        class="rounded-lg shadow-2xl max-w-full h-auto border-4 border-lime-400 rotate 0 max-w-md">
+      <p class="text-center text-gray-400 mt-8 italic text-sm">
+         Mid-fi Wagonscherm aangepast aan feedback
+      </p>
+    </div>
+<div class="text-center mt-16 mb-12">
+  <a href="week7.html" class="inline-block bg-lime-400 hover:bg-lime-600 text-black font-bold text-xl py-4 px-10 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition duration-300">
+    Volgende week →
+  </a>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("overlay-menu").classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>
